@@ -1,0 +1,13 @@
+2025-08-01 02:31:45,354 - restaurant_review_app - INFO - Added food item 'Fries'.
+2025-08-01 02:31:45,356 - restaurant_review_app - INFO - Retrieved all review data.
+2025-08-01 02:31:45,362 - restaurant_review_app - INFO - Added review for 'Salad' with sentiment positive.
+2025-08-01 02:31:45,364 - restaurant_review_app - INFO - Added review for 'Salad' with sentiment negative.
+2025-08-01 02:31:45,366 - restaurant_review_app - INFO - Added review for 'Salad' with sentiment positive.
+2025-08-01 02:31:45,374 - restaurant_review_app - INFO - Created user 'testuser' with role 'customer'.
+2025-08-01 02:31:45,376 - restaurant_review_app - WARNING - Attempted to create user 'testuser', but username already exists.
+2025-08-01 02:31:45,383 - restaurant_review_app - INFO - Created user 'testuser' with role 'customer'.
+2025-08-01 02:31:45,384 - restaurant_review_app - INFO - Retrieved user data for 'testuser'.
+2025-08-01 02:31:45,392 - restaurant_review_app - INFO - Deleted food item 'Burger'.
+2025-08-01 02:31:45,393 - restaurant_review_app - INFO - Retrieved all review data.
+2025-08-01 02:31:45,400 - restaurant_review_app - INFO - Updated food item 'Pizza' to 'Super Pizza'.
+2025-08-01 02:31:45,400 - restaurant_review_app - INFO - Retrieved all review data.
